@@ -40,3 +40,4 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [DIIG CSIS Lookup Tables](https://github.com/CSISdefense/Lookup-Tables) - A bunch of tables used in procurement (including NAICS codes, contracting offices, etc)
 - [USASpending Bot](https://github.com/coforma/usa-spending-bot) - A slack bot that uses usaspending.gov's API to retrieve data on awarded contracts
 - [SAM.gov webscraper](https://github.com/jankaltenegger/SAM.gov-Webscraper) - Use Google Sheets to track SAM opportunities? Here's a tool for that
+- [US federal facilities opportunity snapshot](https://github.com/kackupa/getcontractalerts-public-data/tree/main/us-federal-snapshots/20261128T212436Z) - A November 28, 2026 CSV/JSON selection of 44 SAM.gov janitorial, HVAC and landscaping solicitations, with official notice URLs, schema, checksums and [bid-review worksheets](https://github.com/kackupa/getcontractalerts-public-data/blob/main/US-FEDERAL-FACILITIES-REVIEW.md).
