@@ -33,6 +33,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [procurement-tools](https://github.com/tandemgov/procurement-tools) - A python library for various procurement-related tasks
 - [The Pulse of GovCon's Part9 API](https://thepulsegovcon.com/product/part9-api/) - An API that consolidates opportunities from SAM.gov, Challenge.gov, Grants.gov and legacy FBO.gov
 - [Sec. 889 Compliance Tool](https://github.com/nasa/889-Compliance-SAM-Tool-) - A library built by NASA to quickly determine Vendor 889 Compliance
+- [BidAuthor Public GovCon MCP & Open Data](https://github.com/Sapelo-AI/bidauthor-govcon-mcp) - Zero-auth Streamable HTTP MCP server (16 read-only tools) and CC BY 4.0 datasets ([research data](https://bidauthor.com/research-data)) for U.S. federal and SLED bids, tabulations, awards, and recompetes.
 
 ## Data science and other cool stuff
 
