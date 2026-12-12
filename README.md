@@ -33,6 +33,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [procurement-tools](https://github.com/tandemgov/procurement-tools) - A python library for various procurement-related tasks
 - [The Pulse of GovCon's Part9 API](https://thepulsegovcon.com/product/part9-api/) - An API that consolidates opportunities from SAM.gov, Challenge.gov, Grants.gov and legacy FBO.gov
 - [Sec. 889 Compliance Tool](https://github.com/nasa/889-Compliance-SAM-Tool-) - A library built by NASA to quickly determine Vendor 889 Compliance
+- [sam-gov-opportunities](https://github.com/wjewell3/sam-gov-opportunities) - Filter SAM.gov contract opportunities from the free daily bulk CSV in Python (standard library only, no API key), with fixes for the file's mixed encoding
 
 ## Data science and other cool stuff
 
