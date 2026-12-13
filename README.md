@@ -40,3 +40,5 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [DIIG CSIS Lookup Tables](https://github.com/CSISdefense/Lookup-Tables) - A bunch of tables used in procurement (including NAICS codes, contracting offices, etc)
 - [USASpending Bot](https://github.com/coforma/usa-spending-bot) - A slack bot that uses usaspending.gov's API to retrieve data on awarded contracts
 - [SAM.gov webscraper](https://github.com/jankaltenegger/SAM.gov-Webscraper) - Use Google Sheets to track SAM opportunities? Here's a tool for that
+- [Shaavir Federal Recompetes](https://www.shaavir.com/recompetes) - Federal contracts and IDIQ, GWAC and BPA vehicles ending soon, by agency and NAICS, with incumbent, value and set-aside. Built on USAspending data.
+- [Shaavir Federal Labor Rates](https://www.shaavir.com/markets/rates) - GSA schedule ceiling rates set against BLS wage estimates for each labor category, with ranges by education and experience
