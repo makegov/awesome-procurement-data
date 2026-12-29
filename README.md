@@ -36,6 +36,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 ## Data science and other cool stuff
 
+- [Alertadata United States datasets](https://alertadata.com/datasets/united-states-data) - Page describing US federal contract awards from USAspending.gov and procurement records from Chicago, Los Angeles, San Francisco, Washington State and New York City, with links to free evaluation samples; the full files and live API are paid (submitted by Alertadata)
 - [David Gill's Acquisition Innovation repo](https://github.com/DGill-Procurement/AcquisitionInnovation) - Structured transaction reports from USASpending.gov and some NLP utilities using R
 - [DIIG CSIS Lookup Tables](https://github.com/CSISdefense/Lookup-Tables) - A bunch of tables used in procurement (including NAICS codes, contracting offices, etc)
 - [USASpending Bot](https://github.com/coforma/usa-spending-bot) - A slack bot that uses usaspending.gov's API to retrieve data on awarded contracts
