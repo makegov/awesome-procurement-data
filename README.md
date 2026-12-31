@@ -38,5 +38,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 - [David Gill's Acquisition Innovation repo](https://github.com/DGill-Procurement/AcquisitionInnovation) - Structured transaction reports from USASpending.gov and some NLP utilities using R
 - [DIIG CSIS Lookup Tables](https://github.com/CSISdefense/Lookup-Tables) - A bunch of tables used in procurement (including NAICS codes, contracting offices, etc)
+- [Contract Flow](https://www.shaavir.com/tools/contract-flow/) - Free interactive view of FY2026 USASpending contract obligations across 32 NAICS industries, with top agencies, five-year trends and leading suppliers (built by Shaavir)
+- [Burn Rate Calculator](https://www.shaavir.com/tools/burn-rate-cliff/) - Look up a contract from USASpending and compare obligations against its ceiling and remaining period of performance (built by Shaavir)
 - [USASpending Bot](https://github.com/coforma/usa-spending-bot) - A slack bot that uses usaspending.gov's API to retrieve data on awarded contracts
 - [SAM.gov webscraper](https://github.com/jankaltenegger/SAM.gov-Webscraper) - Use Google Sheets to track SAM opportunities? Here's a tool for that
