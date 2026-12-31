@@ -40,3 +40,4 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [DIIG CSIS Lookup Tables](https://github.com/CSISdefense/Lookup-Tables) - A bunch of tables used in procurement (including NAICS codes, contracting offices, etc)
 - [USASpending Bot](https://github.com/coforma/usa-spending-bot) - A slack bot that uses usaspending.gov's API to retrieve data on awarded contracts
 - [SAM.gov webscraper](https://github.com/jankaltenegger/SAM.gov-Webscraper) - Use Google Sheets to track SAM opportunities? Here's a tool for that
+- [SAM.gov and Grants.gov spreadsheet guide](https://github.com/Git2TheChoppa/public-data-desk-examples/blob/main/guides/sam-gov-contracts-and-grants-gov-to-spreadsheet.md) - Python script and guide for combining SAM.gov contract opportunities and Grants.gov grants into one CSV
